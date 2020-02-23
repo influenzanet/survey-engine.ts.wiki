@@ -21,24 +21,37 @@ The root component stores further components in the `items` array. These nested 
 * responseGroup (max. 1)
 
 ## 2 - Title Component
+`role: 'title'` | Datatype: `DisplayComponent `
 
-**TODO**
+Title of the survey item, typically displayed at the top. This must be a unique component.
 
 ## 3 - Help Group Component
+`role: 'helpGroup'` | Datatype: `ItemGroupComponent `
 
-**TODO**
+Special (and unique) component for providing the user with additional information about the intention of a question or instructions how to answer it. Typically hidden by default and only visible (e.g. by a popover) when the participant triggers it. 
+
+The `items` array consist only of components with the role `'text'`
 
 ## 4 - Text Component
+`role: 'text'` | Datatype: `DisplayComponent `
 
-**TODO**
+* Arbitrary texts to be displayed in a survey item
+* Typography variation ('h1', 'h2', ... 'body1'... etc. see material-ui Typography) can be selected by the `style` attribute of the component.
+* Item can include more of these at the root level.
 
 ## 5 - Warning Component
+`role: 'warning'` | Datatype: `DisplayComponent `
 
-**TODO**
+* alerts the user of a behaviour that is regarded as incorrect but does not prevent him from carrying on
+* incorrect behaviour evaluated through displayCondition (e.g. referencing a validation rule)
+* content value with the resolved LocalizedObject is displayed
 
 ## 6 - Error Component
+`role: 'error'` | Datatype: `DisplayComponent `
 
-**TODO**
+* alerts the user of a behaviour that is regarded as incorrect and prevents him from carrying on
+* incorrect behaviour evaluated through displayCondition (e.g. referencing a validation rule)
+* content value with the resolved LocalizedObject is displayed
 
 ## 7 - Response Group Component
 `role: 'responseGroup'` | Datatype: `ItemGroupComponent`
