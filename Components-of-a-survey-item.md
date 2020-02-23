@@ -62,6 +62,10 @@ The response group's `items` array can include components with the following rol
 * singleChoiceGroup
 * multipleChoiceGroup
 * dropDownGroup
+* input
+* multilineTextInput
+* numberInput
+* dateInput
 
 ### 7.1 - Single Choice Group Component
 `role: 'singleChoiceGroup'` | Datatype: `ItemGroupComponent`
@@ -115,4 +119,22 @@ The dropdown group currently can only contain components with the role `'option'
 #### 7.3.1 - Dropdown Option Component
 `role: 'option'` | Datatype: `ResponseComponent`
 
-Display content as defined by the `content` attribute (array with items of type `LocalizedObject`)
+### 7.4 - Input Component
+`role: 'input'` | Datatype: `ResponseComponent `
+
+The input role on the root level is used for a single line text input. The optional content is used to set the input label.
+
+### 7.5 - Multiline Text Input Component
+`role: 'multilineTextInput'` | Datatype: `ResponseComponent`
+
+Similar to a normal input, but the component supports multiline user input better - good for asking to feedback or longer free text from the participant.
+
+### 7.6 - Number Input Component
+`role: 'numberInput'` | Datatype: `ResponseComponent`
+
+An input field accepting only numbers as an input. Min, max and step values can be set via the `properties` attribute of the component.
+
+### 7.7 - Date Input Component
+`role: 'dateInput'` | Datatype: `ResponseComponent`
+
+Component with a date picker. Selected dates are transformed into POSIX timestamp format. 
