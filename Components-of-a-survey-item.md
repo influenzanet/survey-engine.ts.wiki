@@ -41,29 +41,54 @@ The root component stores further components in the `items` array. These nested 
 **TODO**
 
 ## 7 - Response Group Component
+`role: 'responseGroup'` | Datatype: `ItemGroupComponent`
 
-**TODO**
+This must be unique component inside the root component's `items` array holding all components related to capturing the participant's answer. 
+
+The response group's `items` array can include components with the following roles:
+* singleChoiceGroup
+* multipleChoiceGroup
+* dropDownGroup
 
 ### 7.1 - Single Choice Group Component
 `role: 'singleChoiceGroup'` | Datatype: `ItemGroupComponent`
 
-**TODO**
+Only a single item from the items array can be selected, typically implemented by radio button in front of the items.
+Valid roles for the items array are:
+* option
+* input
 
 #### 7.1.1 - Single Choice Option Component
 `role: 'option'` | Datatype: `ResponseComponent`
 
+Display content as defined by the `content` attribute (array with items of type `LocalizedObject`). If `description` (also an array of `LocalizedObject`) is defined, it can be displayed on-demand, if user wants to know more about the option (e.g. tooltip or help text when help button clicked). By using description, the display option name can be eventually shorter and provide better overview for the participant.
+
 #### 7.1.2 - Single Choice Input Component
 `role: 'input'` | Datatype: `ResponseComponent`
 
+Text input that allows participant to enter free text as the response's `value`. 
+
+`content` (array with items of type `LocalizedObject`) is used as a text in front of the text input field. If `description` (also an array of `LocalizedObject`) is defined, it will be used as the label of the text field input (above the the text field).
+
 ### 7.2 - Multiple Choice Group Component
 `role: 'multipleChoiceGroup'` | Datatype: `ItemGroupComponent`
-**TODO**
+
+All children of the group are selectable (e.g. typically by a checkbox).
+Valid roles for the items array are:
+* option
+* input
 
 #### 7.2.1 - Multiple Choice Option Component
 `role: 'option'` | Datatype: `ResponseComponent`
 
+Display content as defined by the `content` attribute (array with items of type `LocalizedObject`). If `description` (also an array of `LocalizedObject`) is defined, it can be displayed on-demand, if user wants to know more about the option (e.g. tooltip or help text when help button clicked). By using description, the display option name can be eventually shorter and provide better overview for the participant.
+
 #### 7.2.2 - Multiple Choice Input Component
 `role: 'input'` | Datatype: `ResponseComponent`
+
+Text input that allows participant to enter free text as the response's `value`. 
+
+`content` (array with items of type `LocalizedObject`) is used as a text in front of the text input field. If `description` (also an array of `LocalizedObject`) is defined, it will be used as the label of the text field input (above the the text field).
 
 ### 7.3 - Dropdown Group Component
 `role: 'dropDownGroup'` | Datatype: `ItemGroupComponent`
