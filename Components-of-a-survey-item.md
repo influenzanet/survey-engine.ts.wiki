@@ -1,6 +1,43 @@
 # Components of a Survey Item
 Objects with the type `SurveySingleItem` typically have components stored nested in the `components` attribute. These components contain information about how the item should be displayed/used on the client. 
 
+An item's components can be one of the following data types:
+- DisplayComponent
+- ResponseComponent
+- ItemGroupComponent
+
+Together, we refer to them as `ItemComponent`, so an `ItemComponent` means any of these previous types.
+
+### Type definitions:
+_Implementation of this model can vary in different programming languages._
+
+The base data type containing the common attributes is:
+```
+interface ItemComponentBase {
+  role: string;
+  displayCondition?: Expression;
+  description?: LocalizedString[]; 
+}
+```
+
+For `ItemGroupComponent`, this base is extended to include other components recursively:
+```
+interface ItemGroupComponent extends ItemComponentBase {
+  items: ItemComponent[];
+  order: Expression;
+}
+```
+
+### Attributes:
+**role**: string - defines how the component should be interpreted by the client when it tries to output it. Possible roles are described later on this page.
+
+**displayCondition**: Expression (optional) - this attribute controls the visibility of a component by resolving an expression. The return value of the expression will be evaluated as a boolean type. If the resolved value is true the component will be display, if false it will be hidden. If not defined, the engine should default to true, meaning the component is always displayed.
+
+
+
+
+
+
 **TODO: describe component model, attributes, with different variants (Display, Response, Group, etc.)**
 
 ## 1 - Root Component
