@@ -174,4 +174,12 @@ An input field accepting only numbers as an input. Min, max and step values can 
 ### 7.7 - Date Input Component
 `role: 'dateInput'` | Datatype: `ResponseComponent`
 
-Component with a date picker. Selected dates are transformed into POSIX timestamp format. 
+Component with a date picker. Selected dates are transformed into POSIX timestamp format for the response.
+
+`content` (array with items of type `LocalizedObject`) is used as a text in front of the date input field. If `description` (also an array of `LocalizedObject`) is defined, it will be used as the label of the date field input (above the the text field).
+
+Use the `properties.dateInputMode` attribute for changing what parts of the date should be selected: Possible values are:
+
+* `YMD`: select year, month and date. This is the default and will be used if the attribute is not set. 
+* `YM`: select year and month only.
+* `Y`: select year only.
