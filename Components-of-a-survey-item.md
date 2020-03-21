@@ -181,5 +181,5 @@ Component with a date picker. Selected dates are transformed into POSIX timestam
 Use the `properties.dateInputMode` attribute for changing what parts of the date should be selected: Possible values are:
 
 * `YMD`: select year, month and date. This is the default and will be used if the attribute is not set. 
-* `YM`: select year and month only.
-* `Y`: select year only.
+* `YM`: select year and month only. When using this mode, UTC timestamp start of the selected month will be set as the response. 
+* `Y`: select year only. When using this mode, UTC timestamp start of the selected year will be set as the response. 
