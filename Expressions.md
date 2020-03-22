@@ -5,6 +5,8 @@ TODO: describe expressionArg model
 ## Supported expressions:
 ... TODO
 
+***
+
 ### findPreviousSurveyResponsesByKey
 This method returns the all the previous survey responses with a specific key as an array if any of the present, or an empty array otherwise.
 
@@ -16,6 +18,7 @@ This method returns the all the previous survey responses with a specific key as
 **Returns**:
 Array of `SurveyResponse` objects. 
 
+***
 
 ### getLastFromSurveyResponses
 Get the survey responses for a survey with a specific key (calls method `findPreviousSurveyResponsesByKey`internally) with the largest `submittedAt` timestamp value. 
@@ -25,6 +28,8 @@ Get the survey responses for a survey with a specific key (calls method `findPre
 
 **Returns**:
 One `SurveyResponse` objects with the largest `submittedAt` value or `undefined` if none found.
+
+***
 
 ### getPreviousResponses
 Retrieve all available responses to a specific question from the previous surveys. 
