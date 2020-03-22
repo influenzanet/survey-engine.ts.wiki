@@ -26,4 +26,14 @@ Get the survey responses for a survey with a specific key (calls method `findPre
 **Returns**:
 One `SurveyResponse` objects with the largest `submittedAt` value or `undefined` if none found.
 
+### getPreviousResponses
+Retrieve all available responses to a specific question from the previous surveys. 
+
+**Arguments**:
+* `key: <ExpressionArg.str>`: hierarchical key (e.g. `weekly.qg1.q3`) of a survey item, the responses should be looked up for. 
+
+**Returns**:
+An array of `SurveySingleItemResponse` objects.
+
+
 ... TODO
