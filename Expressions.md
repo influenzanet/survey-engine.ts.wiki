@@ -53,4 +53,18 @@ Filter the array of responses (responses to the same survey item) by accessing a
 **Returns**:
 An array of `SurveySingleItemResponse` objects.
 
+***
+
+### filterResponsesByHasValue
+Filter the array of responses (responses to the same survey item) by accessing a part (`ResponseItem`) of the response and checking if the `value` attribute has a specific content.
+
+**Arguments**:
+* `responsesExp: <ExpressionArg.exp>'`: expression that should return an array of `SurveySingleItemResponse`. This array will be filtered. 
+* `itemKey: <ExpressionArg.str>`: hierarchical key to access a response item of the responses. 
+* `value: <ExpressionArg.str>`: value text the response item should have.
+
+**Returns**:
+An array of `SurveySingleItemResponse` objects.
+
+
 ... TODO
