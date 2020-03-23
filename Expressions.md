@@ -66,5 +66,15 @@ Filter the array of responses (responses to the same survey item) by accessing a
 **Returns**:
 An array of `SurveySingleItemResponse` objects.
 
+*** 
+
+### getLastFromSurveyItemResponses
+Given an array of `SurveySingleItemResponse` objects, this expression should return the one that was answered lastly. 
+
+**Arguments**:
+* `responsesExp: <ExpressionArg.exp>'`: expression that should return an array of `SurveySingleItemResponse`.
+
+**Returns**:
+`SurveySingleItemResponse` objects with largest value from responded array. 
 
 ... TODO
