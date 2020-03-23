@@ -55,7 +55,7 @@ An array of `SurveySingleItemResponse` objects.
 
 ***
 
-### filterResponsesByHasValue
+### filterResponsesByValue
 Filter the array of responses (responses to the same survey item) by accessing a part (`ResponseItem`) of the response and checking if the `value` attribute has a specific content.
 
 **Arguments**:
