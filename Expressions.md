@@ -40,5 +40,17 @@ Retrieve all available responses to a specific question from the previous survey
 **Returns**:
 An array of `SurveySingleItemResponse` objects.
 
+***
+
+### filterResponsesByIncludesKeys
+Filter the array of responses (responses to the same survey item) by accessing a part (`ResponseItem`) of the response and checking if the `items` array of this part includes all the defined response items (defined by specific key). 
+
+**Arguments**:
+* `responsesExp: <ExpressionArg.exp>'`: expression that should return an array of `SurveySingleItemResponse`. This array will be filtered. 
+* `itemKey: <ExpressionArg.str>`: hierarchical key to access a response item of the responses. 
+* `args: <ExpressionArg.str>`: 1 or more keys that should be checked for in the `items` array. All keys must be included. 
+
+**Returns**:
+An array of `SurveySingleItemResponse` objects.
 
 ... TODO
