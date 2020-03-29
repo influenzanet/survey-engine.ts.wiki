@@ -77,4 +77,17 @@ Given an array of `SurveySingleItemResponse` objects, this expression should ret
 **Returns**:
 `SurveySingleItemResponse` objects with largest value from responded array. 
 
+*** 
+
+### getSecondsSince
+Difference between the current timestamp and another timestamp (hardcoded or resolved by an expression).
+
+**Arguments**:
+* `timestamp: <ExpressionArg.exp> or <ExpressionArg.num>'`: timestamp number or an expression that should return a timestamp.
+
+**Returns**:
+Difference between the timestamp from the arguments and the current timestamp resolved by the client. 
+
+*** 
+
 ... TODO
