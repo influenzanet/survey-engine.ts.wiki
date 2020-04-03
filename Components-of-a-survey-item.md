@@ -164,12 +164,12 @@ The input role on the root level is used for a single line text input. The optio
 ### 7.5 - Multiline Text Input Component
 `role: 'multilineTextInput'` | Datatype: `ResponseComponent`
 
-Similar to a normal input, but the component supports multiline user input better - good for asking to feedback or longer free text from the participant.
+Similar to a normal input, but the component supports multiline user input better - good for asking to feedback or longer free text from the participant. The optional content is used to set the input label.
 
 ### 7.6 - Number Input Component
 `role: 'numberInput'` | Datatype: `ResponseComponent`
 
-An input field accepting only numbers as an input. Min, max and step values can be set via the `properties` attribute of the component.
+An input field accepting only numbers as an input. Min, max and step values can be set via the `properties` attribute of the component. The optional content is used to set the input label.
 
 ### 7.7 - Date Input Component
 `role: 'dateInput'` | Datatype: `ResponseComponent`
