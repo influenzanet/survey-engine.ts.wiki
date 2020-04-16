@@ -187,13 +187,21 @@ Use the `properties.dateInputMode` attribute for changing what parts of the date
 ### 7.8 - Slider: Numeric Input Component
 `role: 'sliderNumeric'` | Datatype: `ResponseComponent`
 
-TODO: An input field accepting only numbers as an input. Min, max and step values can be set via the `properties` attribute of the component. The optional content is used to set the input label.
+The input component is implemented as a slider, where user can select numbers between a minimum and maximum values. Min, max and step values can be set via the `properties` attribute of the component. The optional content is used to set the label above the slider.
 
 
 ### 7.9 - Slider: Numeric Range Input Component
 `role: 'sliderNumericRange'` | Datatype: `ResponseComponent`
-TODO: 
+
+The input component is implemented as a slider with two handles, where user can select a range between a minimum and maximum values. The range's start and end will be stored in two items of the Response object. 
+Min, max and step values can be set via the `properties` attribute of the component. The optional content is used to set the label above the slider.
 
 ### 7.10 - Slider: Categorical Input Component
-`role: 'sliderCategorical'` | Datatype: `ResponseComponent`
-TODO: 
+`role: 'sliderCategorical'` | Datatype: `ItemGroupComponent`
+
+This input works similarly to the singleChoiceGroup, where each option from the items array is mapped to one value along the slider. Selected position's key will be added to the responses selection.
+
+#### 7.10.1 - Slider Category Option
+`role: 'option'` | Datatype: `ResponseComponent`
+
+Display content as defined by the `content` attribute (array with items of type `LocalizedObject`).
