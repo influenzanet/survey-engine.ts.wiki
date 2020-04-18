@@ -73,22 +73,22 @@ The `items` array consist only of components with the role `'text'`
 `role: 'text'` | Datatype: `DisplayComponent `
 
 * Arbitrary texts to be displayed in a survey item
-* Typography variation ('h1', 'h2', ... 'body1'... etc. see material-ui Typography) can be selected by the `style` attribute of the component.
+* Typography variation ('h1', 'h2', ... 'body1'... etc. see material-ui Typography) can be selected by the `style` attribute of the component. In addition to the variants defined by material-ui, the 'annotation' variant can be used for explanations. It is rendered slightly differently from normal text and responses for improved legibility.
 * Item can include more of these at the root level.
 
 ## 5 - Warning Component
 `role: 'warning'` | Datatype: `DisplayComponent `
 
-* alerts the user of a behaviour that is regarded as incorrect but does not prevent him from carrying on
-* incorrect behaviour evaluated through displayCondition (e.g. referencing a validation rule)
-* content value with the resolved LocalizedObject is displayed
+* Alerts the user of a behaviour that is regarded as incorrect but does not prevent him from carrying on
+* Incorrect behaviour evaluated through displayCondition (e.g. referencing a validation rule)
+* Content value with the resolved LocalizedObject is displayed
 
 ## 6 - Error Component
 `role: 'error'` | Datatype: `DisplayComponent `
 
-* alerts the user of a behaviour that is regarded as incorrect and prevents him from carrying on
-* incorrect behaviour evaluated through displayCondition (e.g. referencing a validation rule)
-* content value with the resolved LocalizedObject is displayed
+* Alerts the user of a behaviour that is regarded as incorrect and prevents him from carrying on
+* Incorrect behaviour evaluated through displayCondition (e.g. referencing a validation rule)
+* Content value with the resolved LocalizedObject is displayed
 
 ## 7 - Response Group Component
 `role: 'responseGroup'` | Datatype: `ItemGroupComponent`
