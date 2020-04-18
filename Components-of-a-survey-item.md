@@ -205,3 +205,29 @@ This input works similarly to the singleChoiceGroup, where each option from the 
 `role: 'option'` | Datatype: `ResponseComponent`
 
 Display content as defined by the `content` attribute (array with items of type `LocalizedObject`).
+
+### 7.11 - Matrix question
+`role: 'matrix'` | Datatype: `ItemGroupComponent`
+
+Supported row types:
+- headerRow
+- radioRow
+- responseRow
+
+#### 7.11.1 - Header Row
+Supported Cell types:
+- text
+
+#### 7.11.2 - Radio Row
+Supported Cell types:
+- label
+- option
+
+#### 7.11.3 - Response Row
+Supported Cell types:
+- label
+- check
+- input
+- numberInput
+- dropdown
+
