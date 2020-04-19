@@ -103,6 +103,10 @@ The response group's `items` array can include components with the following rol
 * multilineTextInput
 * numberInput
 * dateInput
+* sliderNumeric
+* sliderNumericRange
+* sliderCategorical
+* matrix
 
 ### 7.1 - Single Choice Group Component
 `role: 'singleChoiceGroup'` | Datatype: `ItemGroupComponent`
@@ -169,7 +173,8 @@ Similar to a normal input, but the component supports multiline user input bette
 ### 7.6 - Number Input Component
 `role: 'numberInput'` | Datatype: `ResponseComponent`
 
-An input field accepting only numbers as an input. Min, max and step values can be set via the `properties` attribute of the component. The optional content is used to set the input label.
+An input field accepting only numbers as an input. Min, max and step values can be set via the `properties` attribute of the component.
+Optional `content` and `description` attributes can be applies. Content will be display permanently (e.g. in front of the input), description is used as a tooltip.
 
 ### 7.7 - Date Input Component
 `role: 'dateInput'` | Datatype: `ResponseComponent`
@@ -209,25 +214,37 @@ Display content as defined by the `content` attribute (array with items of type 
 ### 7.11 - Matrix question
 `role: 'matrix'` | Datatype: `ItemGroupComponent`
 
+A two dimensional matrix / table of inputs and texts. The content is organised in rows, that contain columns - and responses can be referenced later by the key of the row and the key of the item from inside this row. 
+Rows of the matrix (except the header row) can be randomised.
+
 Supported row types:
-- headerRow
+- headerRow (only one per matrix)
 - radioRow
 - responseRow
 
 #### 7.11.1 - Header Row
-Supported Cell types:
-- text
+`role: 'headerRow'` | Datatype: `ItemGroupComponent`
+
+This special row type will be displayed at the top of the table. It contains items with `role: "text"` for each column of the table. `content` of these items will be displayed in the table cell and `description` of the items is used as a tooltip.
 
 #### 7.11.2 - Radio Row
+`role: 'radioRow'` | Datatype: `ItemGroupComponent`
+
+Works as a single choice question inside the row - only one of the options can be selected at once.
+
 Supported Cell types:
-- label
-- option
+- label: static text defined by the `content` attribute.
+- option: radio buttons to trigger (change) selection for the row.
 
 #### 7.11.3 - Response Row
-Supported Cell types:
-- label
-- check
-- input
-- numberInput
-- dropdown
+`role: 'responseRow'` | Datatype: `ItemGroupComponent`
+
+The more general "response row" can include different types of input items and labels. These items will be rendered sequentially, as they are in the array - not randomised (so that each column can correspond to some column label).
+
+Supported Cell types (by role):
+- label: used for static texts defined by the `content` attribute. 
+- check: a checkbox that can be checked or unchecked. A row can contain multiple checkboxes that can be checked at the same time.
+- input: mapped to an normal text input as defined by 7.4 - Input Component
+- numberInput:  mapped to a normal numeric input as defined by 7.6 - Number Input Component
+- dropDownGroup: mapped to the dropdown group as defined by 7.3 - Dropdown Group Component
 
