@@ -114,19 +114,14 @@ The response group's `items` array can include components with the following rol
 Only a single item from the items array can be selected, typically implemented by radio button in front of the items.
 Valid roles for the items array are:
 * option
-* input
+* dateInput: mapped to an date input as defined by 7.7 - Date Input Component
+* input: mapped to an normal text input as defined by 7.4 - Input Component
+* numberInput:  mapped to a normal numeric input as defined by 7.6 - Number Input Component
 
 #### 7.1.1 - Single Choice Option Component
 `role: 'option'` | Datatype: `ResponseComponent`
 
 Display content as defined by the `content` attribute (array with items of type `LocalizedObject`). If `description` (also an array of `LocalizedObject`) is defined, it can be displayed on-demand, if user wants to know more about the option (e.g. tooltip or help text when help button clicked). By using description, the display option name can be eventually shorter and provide better overview for the participant.
-
-#### 7.1.2 - Single Choice Input Component
-`role: 'input'` | Datatype: `ResponseComponent`
-
-Text input that allows participant to enter free text as the response's `value`. 
-
-`content` (array with items of type `LocalizedObject`) is used as a text in front of the text input field. If `description` (also an array of `LocalizedObject`) is defined, it will be used as the label of the text field input (above the the text field).
 
 ### 7.2 - Multiple Choice Group Component
 `role: 'multipleChoiceGroup'` | Datatype: `ItemGroupComponent`
