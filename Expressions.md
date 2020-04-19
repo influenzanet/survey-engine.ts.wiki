@@ -7,6 +7,36 @@ TODO: describe expressionArg model
 
 ***
 
+### responseHasKeysAll
+This methods returns true if a specific response item (nested) has all keys from the argument list in its items array. This function uses current responses of the survey (not previous surveys).
+
+**Arguments**:
+* `survey item key: <ExpressionArg.str>`: key of the survey item. 
+* `response item key: <ExpressionArg.str>`: key of the nested response item.
+* `args: <ExpressionArg.str>`: 1 or more keys that should be checked for in the `items` array. All keys must be included.
+
+Example: `data: [ { str: 'weekly.q23' }, { str: '1.1' }, { str: '123' }, { str: '124' }  ]`
+
+**Returns**:
+Boolean value.
+
+***
+
+### responseHasKeysAny
+This methods returns true if a specific response item (nested) has at least one of the keys from the argument list in its items array. This function uses current responses of the survey (not previous surveys).
+
+**Arguments**:
+* `survey item key: <ExpressionArg.str>`: key of the survey item. 
+* `response item key: <ExpressionArg.str>`: key of the nested response item.
+* `args: <ExpressionArg.str>`: 1 or more keys that should be checked for in the `items` array. At least one keys must be included by the response item to return true.
+
+Example: `data: [ { str: 'weekly.q23' }, { str: '1.1' }, { str: '123' }, { str: '124' }  ]`
+
+**Returns**:
+Boolean value.
+
+***
+
 ### findPreviousSurveyResponsesByKey
 This method returns the all the previous survey responses with a specific key as an array if any of the present, or an empty array otherwise.
 
