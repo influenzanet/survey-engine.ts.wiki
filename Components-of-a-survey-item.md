@@ -96,6 +96,7 @@ The `items` array consist only of components with the role `'text'`
 This must be unique component inside the root component's `items` array holding all components related to capturing the participant's answer. 
 
 The response group's `items` array can include components with the following roles:
+* text: mapped to 4 - Text Component
 * singleChoiceGroup
 * multipleChoiceGroup
 * dropDownGroup
