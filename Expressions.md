@@ -37,7 +37,7 @@ Boolean value.
 
 ***
 
-### responseHasKeysOtherThan
+### responseHasOnlyKeysOtherThan
 This methods returns true if a specific response item (nested) has at least one key defined, but only others than in the argument list given. Such an expression can be useful, e.g. to check if any option was selected except "none" and "don't know".
 
 **Arguments**:
