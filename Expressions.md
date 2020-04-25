@@ -151,4 +151,15 @@ Difference between the timestamp from the arguments and the current timestamp re
 
 *** 
 
+### timestampWithOffset
+Generating Posix timestamp with offset.
+
+**Arguments**:
+* `delta: <ExpressionArg.exp> or <ExpressionArg.num>'`:  number of seconds (+/-) or an expression that should return a number.
+
+**Returns**:
+A numeric value, representing the timestamp (Posix) calculated with T + delta (seconds). 
+
+*** 
+
 ... TODO
