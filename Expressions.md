@@ -37,6 +37,21 @@ Boolean value.
 
 ***
 
+### responseHasKeysOtherThan
+This methods returns true if a specific response item (nested) has at least one key defined, but only others than in the argument list given. Such an expression can be useful, e.g. to check if any option was selected except "none" and "don't know".
+
+**Arguments**:
+* `survey item key: <ExpressionArg.str>`: key of the survey item. 
+* `response item key: <ExpressionArg.str>`: key of the nested response item.
+* `args: <ExpressionArg.str>`: 1 or more keys that should be checked for in the `items` array. None of these can be in the response items array.
+
+Example: `data: [ { str: 'weekly.q23' }, { str: '1.1' }, { str: '123' }, { str: '124' }  ]`
+
+**Returns**:
+Boolean value.
+
+***
+
 ### findPreviousSurveyResponsesByKey
 This method returns the all the previous survey responses with a specific key as an array if any of the present, or an empty array otherwise.
 
