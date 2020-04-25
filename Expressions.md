@@ -7,6 +7,22 @@ TODO: describe expressionArg model
 
 ***
 
+### checkResponseValueWithRegex
+Find a response item from a survey item and check if the value matches a specified regular expression. Don't forget to escape `\`.
+
+**Arguments**:
+* `survey item key: <ExpressionArg.str>`: key of the survey item. 
+* `response item key: <ExpressionArg.str>`: key of the nested response item.
+* `regex`: regex in a string format
+
+Example: `data: [ { str: 'weekly.q23' }, { str: '1.1' }, { str: '\\d' }  ]` (includes a number)
+
+**Returns**:
+Boolean value.
+
+
+***
+
 ### responseHasKeysAll
 This methods returns true if a specific response item (nested) has all keys from the argument list in its items array. This function uses current responses of the survey (not previous surveys).
 
