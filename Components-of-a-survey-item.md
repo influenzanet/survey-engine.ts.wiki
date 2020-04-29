@@ -169,7 +169,7 @@ Similar to a normal input, but the component supports multiline user input bette
 ### 7.6 - Number Input Component
 `role: 'numberInput'` | Datatype: `ResponseComponent`
 
-An input field accepting only numbers as an input. Min, max and step values can be set via the `properties` attribute of the component.
+An input field accepting only numbers as an input. Min, max and step values can be set via the `properties` attribute of the component. Step-size with the value 1 will only allow integers to be entered.
 Optional `content` and `description` attributes can be applies. Content will be display permanently (e.g. in front of the input), description is used as a tooltip.
 
 ### 7.7 - Date Input Component
