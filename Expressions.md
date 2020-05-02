@@ -107,7 +107,7 @@ An array of `SurveySingleItemResponse` objects.
 Filter the array of responses (responses to the same survey item) by accessing a part (`ResponseItem`) of the response and checking if the `items` array of this part includes all the defined response items (defined by specific key). 
 
 **Arguments**:
-* `responsesExp: <ExpressionArg.exp>'`: expression that should return an array of `SurveySingleItemResponse`. This array will be filtered. 
+* `responsesExp: <ExpressionArg.exp>`: expression that should return an array of `SurveySingleItemResponse`. This array will be filtered. 
 * `itemKey: <ExpressionArg.str>`: hierarchical key to access a response item of the responses. 
 * `args: <ExpressionArg.str>`: 1 or more keys that should be checked for in the `items` array. All keys must be included. 
 
@@ -155,11 +155,22 @@ Difference between the timestamp from the arguments and the current timestamp re
 Generating Posix timestamp with offset.
 
 **Arguments**:
-* `delta: <ExpressionArg.exp> or <ExpressionArg.num>'`:  number of seconds (+/-) or an expression that should return a number.
+* `delta: <ExpressionArg.exp> or <ExpressionArg.num>`:  number of seconds (+/-) or an expression that should return a number.
 
 **Returns**:
 A numeric value, representing the timestamp (Posix) calculated with T + delta (seconds). 
 
 *** 
+### dateResponseDiffFromNow
+Calculating the time difference between now and the selected date from the dateInput.
+
+**Arguments**:
+* `itemKey: <ExpressionArg.str>`:  key of the response item where the dateInput is references.
+* `responseKey: <ExpressionArg.str>`: key (with path) to the dateInput response.
+* `unit: <ExpressionArg.str>`: The supported measurements are years, months, weeks, days, hours, minutes, and seconds.
+* `ignoreSign: <ExpressionArg.num>`: should be one, then return value will remove negative sign.
+
+**Returns**:
+A numeric value with the difference given in the selected units. 
 
 ... TODO
