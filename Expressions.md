@@ -168,7 +168,7 @@ Calculating the time difference between now and the selected date from the dateI
 * `itemKey: <ExpressionArg.str>`:  key of the response item where the dateInput is references.
 * `responseKey: <ExpressionArg.str>`: key (with path) to the dateInput response.
 * `unit: <ExpressionArg.str>`: The supported measurements are years, months, weeks, days, hours, minutes, and seconds.
-* `ignoreSign: <ExpressionArg.num>`: should be one, then return value will remove negative sign.
+* `ignoreSign: <ExpressionArg.num>`: if equals one, then return value will remove negative sign.
 
 **Returns**:
 A numeric value with the difference given in the selected units. 
