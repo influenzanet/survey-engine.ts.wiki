@@ -1,6 +1,25 @@
-TODO: describe expression model
-TODO: describe expressionArg model
+An Expression has the following interface :
 
+```ts
+interface Expression {
+    name: ExpressionName;
+    returnType?: string;
+    data?: ExpressionArg[];
+}
+```
+Expression `name` represents the name of the operator to evaluate (action, function name or comparison operator), `data` the arguments list passed to the operator.
+
+ExpressionArg's interface is defined by
+
+```ts
+interface ExpressionArg {
+    dtype?:  'str' | 'num' | 'exp'; 
+    exp?: Expression;
+    str?: string;
+    num?: number;
+}
+```
+`dtype` indicate how to interpret and the the argument value. The value is stored in the field named by `dtype` (e.g if `dtype` equals 'str' the value will be in the `str` field, if `dtype` equals 'exp', the argument value will be in 'exp' field).
 
 ## Supported expressions:
 ... TODO
