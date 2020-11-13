@@ -26,6 +26,22 @@ interface ItemGroupComponent extends ItemComponentBase {
   items: ItemComponent[];
   order: Expression;
 }
+
+```
+For `ResponseComponent`, this base is extended by:
+```
+interface ResponseComponent extends ItemComponentBase {
+  dtype: string;
+  Properties: ComponentProperties;
+}
+
+interface ComponentProperties {
+    min?: ExpressionArg | number;
+    max?: ExpressionArg | number;
+    stepSize?: ExpressionArg | number;
+    dateInputMode?: ExpressionArg | string;
+}
+
 ```
 
 ### Attributes:
