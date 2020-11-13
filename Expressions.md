@@ -1,3 +1,13 @@
+Expression is a way to represents a runtime operation in order to evaluate a condition, make an action, or get a value.
+They are used in many parts of the survey engine to handle logic:
+
+For example:
+ - To determine if a SurveyItemComponent should be displayed
+ - To determine the validation rules of a SurveyItem
+ - To determine the SurveyItemGroup selection rule
+ - To describe how to pre-fill a survey
+
+
 An Expression has the following interface :
 
 ```ts
