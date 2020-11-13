@@ -20,6 +20,7 @@ interface ExpressionArg {
 }
 ```
 `dtype` indicate how to interpret and the the argument value. The value is stored in the field named by `dtype` (e.g if `dtype` equals 'str' the value will be in the `str` field, if `dtype` equals 'exp', the argument value will be in 'exp' field).
+if `dtype` is not provided, the value is expected to be in `str`.
 
 ## Supported expressions:
 ... TODO
