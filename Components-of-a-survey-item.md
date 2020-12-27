@@ -95,6 +95,9 @@ Currently supported values for the `style` array:
 - **variation**: set by `{ "key": "variation", "value": "<variation-value>"}`. Valid values are: `h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `p`, `li`. If not defined, the component will be mapped to `p` and it will remove default bottom margin of the paragraph in the web-app implementation.
 - **className**: set by `{ "key": "className", "value": "<list of classes"}`. It is possible to add valid css classes to the text component (e.g., "fst-italic" -> bootstrap-v5 for italic, or "text-center" for centered text). Separate multiple class names with spaces. 
 
+If one line needs to include different stylings (e.g. "This line contains a **bold** and *italic* styles"), use the `items` list for defining the parts. Each item can contain its own className variable. If `items` is defined for the parent "text", content is ignored, and the displayed component will contain the list of `<span>` items with the attached class.
+By combining empty content for specific languages, order variations can be also created. 
+
 ## 5 - Warning Component
 `role: 'warning'` | Datatype: `DisplayComponent `
 
