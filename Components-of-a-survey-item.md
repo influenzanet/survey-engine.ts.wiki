@@ -181,7 +181,9 @@ The dropdown group currently can only contain components with the role `'option'
 ### 7.4 - Input Component
 `role: 'input'` | Datatype: `ResponseComponent `
 
-The input role on the root level is used for a single line text input. The optional content is used to set the input label.
+The input role on the root level is used for a single line text input or embedded in a multiple choice or single choice group e.g.
+The `content` attribute defines the label in front of the input, the `description` is used as a placeholder value.
+
 
 ### 7.5 - Multiline Text Input Component
 `role: 'multilineTextInput'` | Datatype: `ResponseComponent`
