@@ -203,4 +203,15 @@ Calculating the time difference between now and the selected date from the dateI
 **Returns**:
 A numeric value with the difference given in the selected units. 
 
+*** 
+### countResponseItems
+Counting how many responses are selected for a specific response slot.
+
+**Arguments**:
+* `itemKey: <ExpressionArg.str>`:  key of the question item.
+* `responseKey: <ExpressionArg.str>`: key (with path) to the response slot (e.g. multiple choice group).
+
+**Returns**:
+Number of items selected for the group, or -1 if the item was not found.
+
 ... TODO
